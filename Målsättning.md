@@ -1,11 +1,11 @@
-# Språk
+### Språk
 * Ruby
 * PHP
 * JS/CoffeeScript
 
-# Ramverk
+### Ramverk
 * Smashing
 
-# Program
+### Program
 * Docker
 * Kubernetes
