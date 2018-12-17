@@ -1,1 +1,11 @@
-This is the page for our goal
+# Språk
+* Ruby
+* PHP
+* JS/CoffeeScript
+
+# Ramverk
+* Smashing
+
+# Program
+* Docker
+* Kubernetes
